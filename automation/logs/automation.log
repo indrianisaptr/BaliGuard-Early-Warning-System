@@ -1879,3 +1879,14 @@
 2026-12-18 01:14:58,488 [INFO] automation.storage.staging_writer: staging_write source=usd_idr key=2026-12 path=/home/runner/work/BaliGuard-Early-Warning-System/BaliGuard-Early-Warning-System/automation/data/staging/usd_idr/2026-12.json
 2026-12-18 01:14:58,488 [INFO] automation.scheduler.run_job: [4/4] Tersimpan di: /home/runner/work/BaliGuard-Early-Warning-System/BaliGuard-Early-Warning-System/automation/data/staging/usd_idr/2026-12.json
 2026-12-18 01:14:58,488 [INFO] automation.scheduler.run_job: Job usd_idr SELESAI sukses untuk month=2026-12
+2026-12-19 01:01:55,456 [INFO] automation.scheduler.run_job: [1/4] Fetch USD/IDR mulai (target_month=current)
+2026-12-19 01:01:55,912 [INFO] automation.fetch.usd_idr: fetch_usd_idr_latest result={'month': '2026-12', 'usd_idr_avg': 18434.01, 'usd_idr_source': 'exchangerate-api', 'fetched_at': '2026-12-19T01:01:55.457010+00:00'}
+2026-12-19 01:01:55,912 [INFO] automation.scheduler.run_job: [1/4] Fetch selesai: {'month': '2026-12', 'usd_idr_avg': 18434.01, 'usd_idr_source': 'exchangerate-api', 'fetched_at': '2026-12-19T01:01:55.457010+00:00'}
+2026-12-19 01:01:55,912 [INFO] automation.scheduler.run_job: [2/4] Validasi mulai
+2026-12-19 01:01:55,912 [INFO] automation.scheduler.run_job: [2/4] Validasi lolos
+2026-12-19 01:01:55,913 [INFO] automation.scheduler.run_job: [3/4] Cleaning ringan mulai
+2026-12-19 01:01:55,913 [INFO] automation.scheduler.run_job: [3/4] Cleaning selesai: {'month': '2026-12', 'usd_idr_avg': 18434.01, 'usd_idr_source': 'exchangerate-api', 'fetched_at': '2026-12-19T01:01:55.457010+00:00'}
+2026-12-19 01:01:55,913 [INFO] automation.scheduler.run_job: [4/4] Simpan ke staging mulai
+2026-12-19 01:01:55,913 [INFO] automation.storage.staging_writer: staging_write source=usd_idr key=2026-12 path=/home/runner/work/BaliGuard-Early-Warning-System/BaliGuard-Early-Warning-System/automation/data/staging/usd_idr/2026-12.json
+2026-12-19 01:01:55,913 [INFO] automation.scheduler.run_job: [4/4] Tersimpan di: /home/runner/work/BaliGuard-Early-Warning-System/BaliGuard-Early-Warning-System/automation/data/staging/usd_idr/2026-12.json
+2026-12-19 01:01:55,913 [INFO] automation.scheduler.run_job: Job usd_idr SELESAI sukses untuk month=2026-12
